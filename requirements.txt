@@ -1,0 +1,10 @@
+<<<<<<< HEAD
+flask
+gunicorn
+scikit-learn
+=======
+flask
+scikit-learn
+pandas
+>>>>>>> origin/main
+numpy
